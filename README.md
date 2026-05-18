@@ -15,7 +15,7 @@ The project implements an automated optimization workflow in which MATLAB genera
 The design target is a compact patch antenna for the sub-6 GHz 5G region. The optimized antenna resonates at **3.16 GHz**, with **S11 = -39.649 dB** and a real input impedance of **49.94 Ohm** at resonance.
 
 <p align="center">
-  <img src="assets/antenna_geometry.png" alt="Microstrip patch antenna geometry" width="760">
+  <img src="assets/antenna_geometry.png" alt="Microstrip patch antenna geometry" width="450">
 </p>
 
 <p align="center">
