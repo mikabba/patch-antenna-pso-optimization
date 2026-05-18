@@ -1,0 +1,5 @@
+Metric,PSO result,Genetic Algorithm reference
+Resonance frequency,3.16 GHz,3.89 GHz
+S11 at resonance,-39.649 dB,-24.47 dB
+Bandwidth,200 MHz,14 MHz
+Gain at resonance,-18.52 dBi,-0.647 dBi

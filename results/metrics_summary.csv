@@ -1,0 +1,14 @@
+Metric,Value
+Resonance frequency,3.16 GHz
+Real impedance at resonance,49.94 Ohm
+Objective function value,0.05
+S11 at resonance,-39.649 dB
+Bandwidth at -5 dB,200 MHz
+Gain at resonance,-18.52 dBi
+Directivity at resonance,0.9728 dBi
+Main-lobe direction at resonance,9 deg
+Main-lobe angular coverage at resonance,98.5 deg
+Gain at 4 GHz,48.76 dBi
+Directivity at 4 GHz,145.7 dBi
+Main-lobe direction at 4 GHz,0 deg
+Main-lobe angular coverage at 4 GHz,96.9 deg
