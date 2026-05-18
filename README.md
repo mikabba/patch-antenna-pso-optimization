@@ -128,10 +128,6 @@ Invalid geometries are assigned a penalty value and are not passed to CST. This 
   <img src="assets/objective_constraints.png" alt="Objective function and constraints" width="760">
 </p>
 
-<p align="center">
-  <em>Figure 4. Objective function, penalty logic and feasibility constraints used before CST simulation.</em>
-</p>
-
 ---
 
 ## 6. Objective function
@@ -180,14 +176,6 @@ At every iteration, particles update their positions according to their local be
 ## 8. MATLAB-CST simulation workflow
 
 The optimization loop is executed through MATLAB, while electromagnetic validation is delegated to CST Studio Suite.
-
-<p align="center">
-  <img src="assets/matlab_cst_workflow.png" alt="MATLAB CST simulation workflow" width="760">
-</p>
-
-<p align="center">
-  <em>Figure 5. MATLAB-CST workflow used to generate geometries, run simulations and extract antenna metrics.</em>
-</p>
 
 The workflow is:
 
