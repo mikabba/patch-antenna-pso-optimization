@@ -32,3 +32,35 @@ codegen/
 *.bak
 *.swp
 *~
+
+# MATLAB temporary files
+*.asv
+*.m~
+*.autosave
+*.mex*
+slprj/
+codegen/
+
+# CST generated/cache/simulation artifacts
+*.log
+*.tmp
+*.bak
+*.cache
+*.sdb
+*.dss
+*.dib
+*.sab
+*.parmap
+*.msh
+*.fct
+ModelCache/
+Temp/
+Result/
+Model/DS/
+ModelCache/
+*.cst.lock
+
+# OS temporary files
+.DS_Store
+Thumbs.db
+~$*
